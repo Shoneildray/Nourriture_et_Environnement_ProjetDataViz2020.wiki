@@ -1,6 +1,6 @@
-Projet Data Vizualization.
+# Projet Data Vizualization
 
 Par : 
-BERHOCOIRIGOIN Elena
-EL HADDAD Amal
-NOLLET Bastien
+- BERHOCOIRIGOIN Elena
+- EL HADDAD Amal
+- NOLLET Bastien
