@@ -25,7 +25,9 @@ Nos visualisations s'adresseront donc à un public non expert, sans connaissance
   
 # Sources de données choisies  
   
-[...]
+[...]  
+
+Pour plus d'informations, voir la section "Données".
 
 # Travaux importants liés au projet  
 
@@ -43,4 +45,4 @@ Mise en place de points hebdomadaires.
 
 # Scan des esquisses finales
 
-[...]
+Voir la section "Esquisses Finales".
