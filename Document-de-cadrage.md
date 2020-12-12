@@ -16,3 +16,8 @@ En effet, se nourrir étant un des besoins les plus essentiels, l’imaginaire c
 Puisque c’est un sujet qui nous concerne tous, et au vu de l’ampleur et de la diversité de ses impacts, notre travail vise finalement à informer et à améliorer la compréhension des enjeux environnementaux sous-jacents à la production et à la consommation des produits alimentaires.  
 
 </p>
+
+# À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?  
+
+Nos visualisations s'adresseront donc à un public non expert, sans connaissance particulière du sujet, autrement dit : le grand public.  
+(Tâches à venir)
