@@ -65,4 +65,8 @@ Mise en place de points hebdomadaires.
 
 # Scan des esquisses finales
 
+
+Visualisation 3, version 1 : Carte choroplèthe des émissions de gaz à effet de serre via importations et exportations, en fonction du mode de transport utilisé :
+![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-1.png)
+
 Voir la section "Esquisses Finales".
