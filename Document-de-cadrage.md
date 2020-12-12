@@ -72,14 +72,21 @@ Mise en place de points hebdomadaires.
 # Scan des esquisses
 
 #### Visualisation 2 - version 1 :    
+    
 Inspiration [GapMinder World](https://www.gapminder.org/tools/?from=world). Nuage de points des pertes et gaspillage alimentaires en fonction du revenu moyen par pays, et évolution au cours du temps. En parallèle : taille de la population par pays et comparaison pays développés / pays en développement.
-![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/Esquisse2.png)
+![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/Esquisse2.png)  
+
+#### Visualisation 2 - version 2 :   
+Courbes de l'évolution au cours du temps de la population mondiale, portée par les pays en développement, et des pertes et gaspillage alimentaires.  
+![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/Esquisse2-V2.png)
 
 #### Visualisation 3 - version 1 :   
-Carte choroplèthe des émissions de CO2 dues aux importations et exportations (transports internationaux), en fonction du mode de transport utilisé (route, aérien, maritime, fluvial, fer).
+Carte choroplèthe des émissions de CO2 dues aux importations et exportations (transports internationaux), en fonction du mode de transport utilisé (route, aérien, maritime, fluvial, fer).  
+  
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-1.png)
 
 #### Visualisation 3 - version 2 :
-Évolution de la quantité de terre cultivées et du rendement des terres cultivées, mis en relation avec l'évolution de la quantité de pesticides utilisés dans le monde.
+Évolution de la quantité de terre cultivées et du rendement des terres cultivées, mis en relation avec l'évolution de la quantité de pesticides utilisés dans le monde.  
+  
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-2.png)
 Voir la section "Esquisses Finales".
