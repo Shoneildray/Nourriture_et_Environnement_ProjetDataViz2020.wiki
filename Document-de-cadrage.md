@@ -27,7 +27,7 @@ Nos visualisations s'adresseront donc à un public non expert, sans connaissance
   
 [...]
 
-# Travaux important liés au projet  
+# Travaux importants liés au projet  
 
 
 # Organisation  
