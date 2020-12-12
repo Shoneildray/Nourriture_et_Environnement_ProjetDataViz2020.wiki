@@ -11,7 +11,7 @@ Ce document a pour objectif de :
 
 Dans le contexte d’un avenir caractérisé à la fois par la poursuite d’une croissance démographique inédite – la population mondiale devrait atteindre 10,9 milliards d’habitants d’ici 2100 – et par la perception de plus en plus aiguë des limites planétaires, que les dérèglements climatiques ne feront qu’accentuer, ce projet a pour but de sensibiliser à la question de l’impact environnemental qu’ont nos modes de production et de consommation en ce qui concerne l’alimentation.    
   
-En effet, se nourrir étant un des besoins les plus essentiels, l’imaginaire collectif l’associe volontairement à une activité naturelle, « verte », par opposition aux transports par exemple, qui sont facilement pointés du doigt lorsque la problématique de soutenabilité est évoquée. Or, le sujet de l’alimentation est en réalité transverse, et fait intervenir de nombreux autres secteurs de la société, y compris les transports. De la fourche à l’assiette, de nombreuses pressions sur l’environnement peuvent ainsi être attribuées au fait alimentaire : consommation d’eau et d’énergie, émissions de gaz à effet de serre, production de déchets, pollution et dégradation des milieux, épuisement des ressources naturelles, impact sur la biodiversité … Et la croissance démographique risque d’exacerber ces tensions du fait de l’explosion de la demande conjuguée à un bien-être matériel accru (transition alimentaire).   
+En effet, se nourrir étant un des besoins les plus essentiels, l’imaginaire collectif l’associe volontairement à une activité naturelle, « verte », par opposition aux transports par exemple, qui sont facilement pointés du doigt lorsque la problématique de soutenabilité est évoquée. Or, la thématique de l’alimentation est en réalité transverse, et fait intervenir de nombreux autres secteurs de la société, y compris les transports. De la fourche à l’assiette, de nombreuses pressions sur l’environnement peuvent ainsi être attribuées au fait alimentaire : consommation d’eau et d’énergie, émissions de gaz à effet de serre, production de déchets, pollution et dégradation des milieux, épuisement des ressources naturelles, impact sur la biodiversité … Et la croissance démographique risque d’exacerber ces tensions du fait de l’explosion de la demande conjuguée à un bien-être matériel accru (transition alimentaire).   
   
 Puisque c’est un sujet qui nous concerne tous, et au vu de l’ampleur et de la diversité de ses impacts, notre travail vise à informer et à améliorer la compréhension des enjeux environnementaux sous-jacents à la production et à la consommation des produits alimentaires.  
 
@@ -28,18 +28,7 @@ Nos visualisations s'adresseront donc à un public non expert, sans connaissance
 [...]
 
 # Travaux importants liés au projet  
-Lister 3 projets liés au votre, par exemple : des projets avec des jeux de données similaires, des projets proposant des techniques de visualisation que vous trouvez intéressantes, des articles scientifiques présentant une technique ou une description du problème qui vous sera utile... Pour chaque travail, expliquer en quoi il vous semble intéressant par rapport à votre projet, et en quoi il pourrait être amélioré.
 
-https://ourworldindata.org/environmental-impacts-of-food#land-use
-Étant la sensibilisation du consommateur un des objectifs de notre projet, avoir un aperçu de l’impact environnemental de leurs alimentations, induira un comportement de consommation plus enclins à sélectionner une option plus écologique.
-L’article Environmental impacts of food production, de Hannah Ritchie et Max Roser, qui se fonde principalement sur les recherches de Joseph Poore et Thomas Nemecek : Reducing food’s environmental impacts through producers and consumers, va nous servir en partie de source de données pour nos visualisations. D’autre part, nous utiliserons ce travail comme base de comparaison et de vérification de la cohérence des résultats de l’analyse.  
-Notre apport à cette visualisation sera d’examiner et capturer la totalité des émissions de gaz à effets de serres par kilogramme de produit alimentaire mesurer en kg d'équivalent de dioxyde de carbone par pays.  Et mettre en avant les différences considérables entre les aliments d'origine animale et végétale. 
-
-Même thème
-https://www.actu-environnement.com/media/pdf/news-32955-etude.pdf
-Etude sur le sujet - cas France
-Le défi Alimentaire, Samuel Rebulard
-Livre qui abordent plusieurs sujets liés à l’alimentation dont la question de la durabilité de notre façon de consommer et produire
 
 # Organisation  
 #### Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
