@@ -20,8 +20,12 @@ Puisque c’est un sujet qui nous concerne tous, et au vu de l’ampleur et de l
 # À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?  
 
 Nos visualisations s'adresseront donc à un public non expert, sans connaissance particulière du sujet, autrement dit : le grand public.  
-  
-[...]
+
+A travers ce projet nous allons plus particulièrement répondre aux questions suivantes :   
+- Pour 11 produits parmi les plus consommés dans le monde, quelle est le volume de gaz à effet de serre émis lors de la production de chacun de ces produits ? Certaines catégories d'aliment se distinguent-elles des autres ? Quelle est l'empreinte carbone par pays pour chacun de ces produits ? Quels pays font figure de "mauvais élèves" ? Des tendances se dégagent-elles ?  
+- Quel est l'amplitude des pertes et gaspillage alimentaires dans le monde et comment ces pertes sont-elles réparties entre les pays, selon le niveau de revenu moyen des populations et entre les différentes étapes de la chaîne de production-distribution-consommation ?
+- Quel est l'impact en termes d'émission de CO2 des importations/exportations liées à l'alimentation et comme ces émissions de CO2 sont-elles réparties dans le monde ?
+- Quelle est la pression exercée par l'agriculture en termes de changement d'utilisation des sols ? Comment le développement des technologies agricoles au sens large permet de freiner cet effet (hausse des rendements agricoles) ? Quel coût environnemental cache la hausse des rendements agricoles ?
   
 # Sources de données choisies  
  
@@ -63,10 +67,10 @@ Mise en place de points hebdomadaires.
 
 [...]
 
-# Scan des esquisses finales
+# Scan des esquisses
 
-
-Visualisation 3, version 1 : Carte choroplèthe des émissions de gaz à effet de serre via importations et exportations, en fonction du mode de transport utilisé :
+#### Visualisation 3 - version 1 :   
+Carte choroplèthe des émissions de gaz à effet de serre via importations et exportations, en fonction du mode de transport utilisé
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-1.png)
 
 Voir la section "Esquisses Finales".
