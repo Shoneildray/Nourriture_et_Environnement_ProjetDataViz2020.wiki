@@ -61,11 +61,13 @@ Livre qui abordent plusieurs sujets liés à l’alimentation dont la question d
 - Miro : Partager les informations, Regrouper les visualisations inspirantes, les liens utiles, les idées tant pour le quizz que pour le contenu du quizz
 - Github : Code, Cahier de bord, Cadrage du projet
 - Discord : Communications entre les séances par messages sur un groupe discord, Organisation de points en vocal
+- Google Docs : Rédaction à plusieurs
 #### Quelles sessions de travail avez vous prévu hors du cours d’ici à la soutenance de janvier ?
 Mise en place de points hebdomadaires.
 #### Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ?    
-
-[...]
+- Amal El-Haddad : Réalisation de la visualisation n°1 (design, développement D3, pré-traitement des données, etc.), création du quizz
+- Bastien Nollet : Réalisation de la visualisation n°3 (design, développement D3, pré-traitement des données, etc.), création du quizz
+- Elena Berhocoïrigoin : Réalisation de la visualisation n°2 (design, développement D3, pré-traitement des données, etc.), scénario du quizz, github-Wiki
 
 # Scan des esquisses
 
