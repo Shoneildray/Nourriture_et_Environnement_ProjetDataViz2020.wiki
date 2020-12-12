@@ -79,4 +79,7 @@ Inspiration [GapMinder World](https://www.gapminder.org/tools/?from=world). Nuag
 Carte choroplèthe des émissions de CO2 dues aux importations et exportations (transports internationaux), en fonction du mode de transport utilisé (route, aérien, maritime, fluvial, fer).
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-1.png)
 
+#### Visualisation 3 - version 2 :
+Évolution de la quantité de terre cultivées et du rendement des terres cultivées, mis en relation avec l'évolution de la quantité de pesticides utilisés dans le monde.
+![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-2.png)
 Voir la section "Esquisses Finales".
