@@ -26,7 +26,7 @@ Nos visualisations s'adresseront donc à un public non expert, sans connaissance
 # Sources de données choisies  
  
 #### Food And Agriculture Organization (FAO) - Nouveaux Bilans Alimentaires
-- **Données** : Tableau complet de la structure de l'approvisionnement alimentaire d'un pays au cours d'une période de référence données. Il indique pour chaque produit alimentaire (primaire ou transformé) les sources d'approvisionnement et leur utilisation. Les données sont exprimées en termes de quantité, de valeur calorique et de teneur en protéines et en graisses.
+- **Données** : Tableau complet de la structure de l'approvisionnement alimentaire d'un pays au cours d'une période de référence donnée. Il indique pour chaque produit alimentaire (primaire ou transformé) les sources d'approvisionnement et leur utilisation. Les données sont exprimées en termes de quantité, de valeur calorique et de teneur en protéines et en graisses.
 - **Couverture géographique** : Mondiale - par pays et région du monde
 - **Durée** : Statistiques depuis 1961 - années disponibles : 2014, 2015, 2016, 2017
 - **Disponible à** : En ligne sur [FAOSTAT](http://www.fao.org/faostat/fr/#data/FBS)  
