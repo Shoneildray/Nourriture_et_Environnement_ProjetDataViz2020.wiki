@@ -24,13 +24,31 @@ Nos visualisations s'adresseront donc à un public non expert, sans connaissance
 [...]
   
 # Sources de données choisies  
+ 
+#### Food And Agriculture Organization (FAO) - Nouveaux Bilans Alimentaires
+- **Données** : Tableau complet de la structure de l'approvisionnement alimentaire d'un pays au cours d'une période de référence données. Il indique pour chaque produit alimentaire (primaire ou transformé) les sources d'approvisionnement et leur utilisation. Les données sont exprimées en termes de quantité, de valeur calorique et de teneur en protéines et en graisses.
+- **Couverture géographique** : Mondiale - par pays et région du monde
+- **Durée** : Statistiques depuis 1961 - années disponibles : 2014, 2015, 2016, 2017
+- **Disponible à** : En ligne sur [FAOSTAT](http://www.fao.org/faostat/fr/#data/FBS)  
   
 [...]  
 
 Pour plus d'informations, voir la section "Données".
 
 # Travaux importants liés au projet  
+Lister 3 projets liés au votre, par exemple : des projets avec des jeux de données similaires, des projets proposant des techniques de visualisation que vous trouvez intéressantes, des articles scientifiques présentant une technique ou une description du problème qui vous sera utile... Pour chaque travail, expliquer en quoi il vous semble intéressant par rapport à votre projet, et en quoi il pourrait être amélioré.  
+[EN COURS]  
 
+ - [Environmental Impacts of Food Production](https://ourworldindata.org/environmental-impacts-of-food), Hannah Ritchie & Max Roser (2020), publié en ligne sur *OurWorldInData.org* :  
+Sensibiliser le consommateur étant un des objectifs de notre projet, nous pensons que lui donner un aperçu de l’impact environnemental qu'a son alimentation pourrait induire chez lui un changement dans sa façon de consommer, et notamment le rendre plus enclin à opter pour les alternatives plus écologiques.
+L’article Environmental impacts of food production, de Hannah Ritchie et Max Roser, qui se fonde principalement sur les recherches de Joseph Poore et Thomas Nemecek : Reducing food’s environmental impacts through producers and consumers, va nous servir en partie de source de données pour nos visualisations. D’autre part, nous utiliserons ce travail comme base de comparaison et de vérification de la cohérence des résultats de l’analyse.  
+Notre apport à cette visualisation sera d’examiner et capturer la totalité des émissions de gaz à effets de serres par kilogramme de produit alimentaire mesurer en kg d'équivalent de dioxyde de carbone par pays.  Et mettre en avant les différences considérables entre les aliments d'origine animale et végétale. 
+
+Même thème
+https://www.actu-environnement.com/media/pdf/news-32955-etude.pdf
+Etude sur le sujet - cas France
+Le défi Alimentaire, Samuel Rebulard
+Livre qui abordent plusieurs sujets liés à l’alimentation dont la question de la durabilité de notre façon de consommer et produire
 
 # Organisation  
 #### Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
