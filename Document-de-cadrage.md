@@ -20,4 +20,9 @@ Puisque c’est un sujet qui nous concerne tous, et au vu de l’ampleur et de l
 # À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?  
 
 Nos visualisations s'adresseront donc à un public non expert, sans connaissance particulière du sujet, autrement dit : le grand public.  
-(Tâches à venir)
+  
+[...]
+  
+# Sources de données choisies  
+  
+[...]
