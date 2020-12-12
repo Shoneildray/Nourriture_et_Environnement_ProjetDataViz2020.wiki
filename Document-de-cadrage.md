@@ -37,8 +37,7 @@ Nos visualisations s'adresseront donc à un public non expert, sans connaissance
 - Discord : Communications entre les séances par messages sur un groupe discord, Organisation de points en vocal
 #### Quelles sessions de travail avez vous prévu hors du cours d’ici à la soutenance de janvier ?
 Mise en place de points hebdomadaires.
-
-# Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ?    
+#### Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ?    
 
 [...]
 
