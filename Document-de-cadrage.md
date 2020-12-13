@@ -25,7 +25,8 @@ A travers ce projet nous allons plus particulièrement répondre aux questions s
 - Pour 11 produits parmi les plus consommés dans le monde, quelle est le volume de **gaz à effet de serre émis lors de la production** de chacun de ces produits ? Certaines catégories d'aliments se distinguent-elles des autres ? Quelle est l'**empreinte carbone par pays** pour chacun de ces produits ? Quels pays font figure de "mauvais élèves" ? Des tendances se dégagent-elles ? [Visualisation 1]
 - Quel est l'amplitude des **pertes et gaspillage alimentaires** dans le monde et comment ces pertes sont-elles réparties entre les pays, selon le niveau de revenu moyen des populations et entre les différentes étapes de la chaîne de production-distribution-consommation ? [Visualisation 2]
 - Quel est l'impact en termes d'**émission de CO2 des importations/exportations liées à l'alimentation** et comment ces émissions de CO2 sont-elles réparties dans le monde ? [Visualisation 3 ?]
-- Quelle est la pression exercée par l'agriculture en termes de **changement d'utilisation des sols** ? Comment le développement des technologies agricoles au sens large permet de freiner cet effet (hausse des **rendements agricoles**) ? Quel coût environnemental cache la hausse des rendements agricoles (pollution via les **produits phytosanitaires**) ? [Visualisation 3 ?]
+- Quelle est la pression exercée par l'agriculture en termes de **changement d'utilisation des sols** ? Comment le développement des technologies agricoles au sens large permet de freiner cet effet (hausse des **rendements agricoles**) ? Quel coût environnemental cache la hausse des rendements agricoles (pollution via les **produits phytosanitaires**) ? [Visualisation 3 ?]  
+De plus, nous aimerions inclure ces visualisations dans un quiz interactif, pour impliquer l'utilisateur. Le quizz aurait un scénario, chaque question aurait un lien avec la visualisation qui apparaîtrait une fois que l'utilisateur aurait répondu, accompagnée d'explications, comme une réponse avec données à l'appui à la question qui était posée.
   
 # Sources de données choisies  
  
@@ -60,7 +61,7 @@ Mise en place de points hebdomadaires.
 #### Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ?    
 - **Amal El-Haddad** : Réalisation de la visualisation n°1 (design, développement D3, pré-traitement des données, etc.), création du quizz
 - **Bastien Nollet** : Réalisation de la visualisation n°3 (design, développement D3, pré-traitement des données, etc.), création du quizz
-- **Elena Berhocoïrigoin** : Réalisation de la visualisation n°2 (design, développement D3, pré-traitement des données, etc.), scénario du quizz, github-Wiki
+- **Elena Berhocoïrigoin** : Réalisation de la visualisation n°2 (design, développement D3, pré-traitement des données, etc.), scénario du quizz, github-Wiki, suivi des échéances
 
 # Scan des esquisses
 #### Visualisation 1 - version 1 :
