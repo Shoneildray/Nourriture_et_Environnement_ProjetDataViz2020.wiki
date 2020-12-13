@@ -66,7 +66,7 @@ Mise en place de points hebdomadaires.
 # Scan des esquisses
 #### Visualisation 1 - version 1 :
 
-
+![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visualisation1.jpg)
 #### Visualisation 2 - version 1 :    
     
 Inspiration [GapMinder World](https://www.gapminder.org/tools/?from=world). Nuage de points des pertes et gaspillage alimentaires en fonction du revenu moyen par pays, et évolution au cours du temps. En parallèle : taille de la population par pays et comparaison pays développés / pays en développement.
