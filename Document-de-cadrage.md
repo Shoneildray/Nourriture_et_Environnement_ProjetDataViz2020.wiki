@@ -64,7 +64,7 @@ Mise en place de points hebdomadaires.
 
 # Scan des esquisses
 #### Visualisation 1 - version 1 :
-Synthèse visuelle des émissions de gaz à effets liées à l'alimentation à travers l'exemple de 11 produits parmi les plus consommés au monde. Pour chaque aliment : émissions de gaz a effets de serre (CO2eq) pour la production d'1kg (tableaux de gauche, unité : CO2eq/kg) (coût écologique intrinsèque). Pour chaque pays et chaque aliment : émissions de gaz à effets de serre liées à la quantité consommée par la population en Kg CO2 équivalent/personne/an (coût écologique lié à nos habitudes de consommation). Filtre pour mettre en surbrillance un pays donné. Couleurs pour distinguer les pays développés des pays en développement. Filtre pour mettre en surbrillance les cinq pays aux valeurs les plus élevées pour chaque aliment, avec affichage du nom + valeur.
+Synthèse visuelle des émissions de gaz à effets liées à l'alimentation à travers l'exemple de 11 produits parmi les plus consommés au monde. Pour chaque aliment : émissions de gaz a effets de serre (CO2eq) pour la production d'1kg (tableaux de gauche, unité : CO2eq/kg) (coût écologique intrinsèque). Pour chaque pays et chaque aliment : émissions de gaz à effets de serre liées à la quantité consommée par la population en KgCO2équivalent/personne/an (coût écologique lié à nos habitudes de consommation). Filtre pour mettre en surbrillance un pays donné. Couleurs pour distinguer les pays développés des pays en développement. Filtre pour mettre en surbrillance les cinq pays aux valeurs les plus élevées pour chaque aliment, avec affichage du nom + valeur.
 
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visualisation1.jpg)
 
@@ -83,7 +83,7 @@ Carte choroplèthe des émissions de CO2 dues aux importations et exportations (
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-1.png)
 
 #### Visualisation 3 - version 2 :
-Évolution de la quantité de terre cultivées et du rendement des terres cultivées, mis en relation avec l'évolution de la quantité de pesticides utilisés dans le monde.  
+Évolution de la quantité de terre cultivées et du rendement des terres cultivées, mis en relation avec l'évolution de la quantité de pesticides utilisés dans le monde. A voir pour les unités utilisées.
   
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-2.png)
 Voir la section "Esquisses Finales".
