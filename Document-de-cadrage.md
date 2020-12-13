@@ -66,6 +66,7 @@ Mise en place de points hebdomadaires.
 # Scan des esquisses
 #### Visualisation 1 - version 1 :
 Synthèse visuelle des émissions de gaz à effets de serre en Kg CO2 équivalent pour 1Kg d’aliments par pays.
+
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visualisation1.jpg)
 
 #### Visualisation 2 - version 1 :    
