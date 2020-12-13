@@ -64,7 +64,7 @@ Mise en place de points hebdomadaires.
 
 # Scan des esquisses
 #### Visualisation 1 - version 1 :
-Synthèse visuelle des émissions de gaz à effets de serre en Kg CO2 équivalent pour 1Kg d’aliments par pays.
+Synthèse visuelle des émissions de gaz à effets liées à l'alimentation à travers l'exemple de 11 produits parmi les plus consommés au monde. Pour chaque aliment : émissions de gaz a effets de serre (CO2eq) pour la production d'1kg (tableaux de gauche, unité : CO2eq/kg) (coût écologique intrinsèque). Pour chaque pays et chaque aliment : émissions de gaz à effets de serre liées à la quantité consommée par la population en Kg CO2 équivalent/personne/an (coût écologique lié à nos habitudes de consommation). Filtre pour mettre en surbrillance un pays donné. Couleurs pour distinguer les pays développés des pays en développement. Filtre pour mettre en surbrillance les cinq pays aux valeurs les plus élevées pour chaque aliment, avec affichage du nom + valeur.
 
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visualisation1.jpg)
 
