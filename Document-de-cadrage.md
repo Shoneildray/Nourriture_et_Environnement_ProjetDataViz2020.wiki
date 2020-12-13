@@ -65,7 +65,7 @@ Mise en place de points hebdomadaires.
 
 # Scan des esquisses
 #### Visualisation 1 - version 1 :
-Emissions de gaz a effets de serre en Kg CO2 équivalent pour 1Kg ou 1L d’aliments par pays.
+Synthèse visuelle des émissions de gaz à effets de serre en Kg CO2 équivalent pour 1Kg d’aliments par pays.
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visualisation1.jpg)
 
 #### Visualisation 2 - version 1 :    
