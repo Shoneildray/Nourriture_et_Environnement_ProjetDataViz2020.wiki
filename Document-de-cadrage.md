@@ -64,6 +64,8 @@ Mise en place de points hebdomadaires.
 - **Elena Berhocoïrigoin** : Réalisation de la visualisation n°2 (design, développement D3, pré-traitement des données, etc.), scénario du quizz, github-Wiki
 
 # Scan des esquisses
+#### Visualisation 1 - version 1 :
+
 
 #### Visualisation 2 - version 1 :    
     
