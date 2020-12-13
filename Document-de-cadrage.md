@@ -22,10 +22,10 @@ Puisque c’est un sujet qui nous concerne tous, et au vu de l’ampleur et de l
 Nos visualisations s'adresseront donc à un public non expert, sans connaissance particulière du sujet, autrement dit : le grand public.  
 
 A travers ce projet nous allons plus particulièrement répondre aux questions suivantes :   
-- Pour 11 produits parmi les plus consommés dans le monde, quelle est le volume de gaz à effet de serre émis lors de la production de chacun de ces produits ? Certaines catégories d'aliments se distinguent-elles des autres ? Quelle est l'empreinte carbone par pays pour chacun de ces produits ? Quels pays font figure de "mauvais élèves" ? Des tendances se dégagent-elles ? [Visualisation 1]
-- Quel est l'amplitude des pertes et gaspillage alimentaires dans le monde et comment ces pertes sont-elles réparties entre les pays, selon le niveau de revenu moyen des populations et entre les différentes étapes de la chaîne de production-distribution-consommation ? [Visualisation 2]
-- Quel est l'impact en termes d'émission de CO2 des importations/exportations liées à l'alimentation et comment ces émissions de CO2 sont-elles réparties dans le monde ? [Visualisation 3 ?]
-- Quelle est la pression exercée par l'agriculture en termes de changement d'utilisation des sols ? Comment le développement des technologies agricoles au sens large permet de freiner cet effet (hausse des rendements agricoles) ? Quel coût environnemental cache la hausse des rendements agricoles (pollution des produits phytosanitaires) ? [Visualisation 3 ?]
+- Pour 11 produits parmi les plus consommés dans le monde, quelle est le volume de **gaz à effet de serre émis lors de la production** de chacun de ces produits ? Certaines catégories d'aliments se distinguent-elles des autres ? Quelle est l'**empreinte carbone par pays** pour chacun de ces produits ? Quels pays font figure de "mauvais élèves" ? Des tendances se dégagent-elles ? [Visualisation 1]
+- Quel est l'amplitude des **pertes et gaspillage alimentaires** dans le monde et comment ces pertes sont-elles réparties entre les pays, selon le niveau de revenu moyen des populations et entre les différentes étapes de la chaîne de production-distribution-consommation ? [Visualisation 2]
+- Quel est l'impact en termes d'**émission de CO2 des importations/exportations liées à l'alimentation** et comment ces émissions de CO2 sont-elles réparties dans le monde ? [Visualisation 3 ?]
+- Quelle est la pression exercée par l'agriculture en termes de **changement d'utilisation des sols** ? Comment le développement des technologies agricoles au sens large permet de freiner cet effet (hausse des **rendements agricoles**) ? Quel coût environnemental cache la hausse des rendements agricoles (pollution des **produits phytosanitaires**) ? [Visualisation 3 ?]
   
 # Sources de données choisies  
  
@@ -40,8 +40,6 @@ A travers ce projet nous allons plus particulièrement répondre aux questions s
 Pour plus d'informations, voir la section "Données".
 
 # Travaux importants liés au projet  
-Lister 3 projets liés au votre, par exemple : des projets avec des jeux de données similaires, des projets proposant des techniques de visualisation que vous trouvez intéressantes, des articles scientifiques présentant une technique ou une description du problème qui vous sera utile... Pour chaque travail, expliquer en quoi il vous semble intéressant par rapport à votre projet, et en quoi il pourrait être amélioré.  
-[EN COURS]  
 
  - **[Environmental Impacts of Food Production](https://ourworldindata.org/environmental-impacts-of-food), Hannah RITCHIE & Max ROSER, publié en ligne sur *OurWorldInData.org* (2020)** :  
 Sensibiliser le consommateur étant l'objectif principal de notre projet, nous pensons que donner un aperçu au susdit consommateur de l’impact environnemental qu'a son alimentation pourrait induire un changement dans sa façon de consommer, le rendant notamment plus enclin à opter pour des alternatives plus écologiques.
@@ -49,12 +47,8 @@ L’article "Environmental Impacts of Food Production", de Hannah RITCHIE et Max
 - **[L'Empreinte Energétique et Carbone de l'Alimentation en France - De la Production à la Consommation](https://www.actu-environnement.com/media/pdf/news-32955-etude.pdf), BARBIER C., COUTURIER C., POUROUCHOTTAMIN P., CAYLA J-M, SYLVESTRE M., PHARABOD I. (2019)** :  
 Cette brochure s'intéresse à la consommation alimentaire des ménages en France métropolitaine, hors productions et transformations alimentaires du territoire national, détaillant les principales étapes du système alimentaire et leur poids relatif dans l'empreinte totale. Elle aborde donc le même thème que celui que nous avons choisi, tout en limitant la portée de l'étude à la France, tandis que nous souhaiterions avoir une vision globale (comprendre : à l'échelle mondiale). Ce travail nous sera utile car il nous aidera à comprendre les multiples facettes du problème et nous a d'ailleurs déjà aidé à orienter nos réflexions lors de la phase de construction des esquisses. 
 - ***Le Défi Alimentaire - Ecologie, Agronomie et Avenir*, Samuel REBULARD, Belin, 2018** :
-
-Même thème
-
-Etude sur le sujet - cas France
-Le défi Alimentaire, Samuel Rebulard
-Livre qui abordent plusieurs sujets liés à l’alimentation dont la question de la durabilité de notre façon de consommer et produire
+  
+[...]
 
 # Organisation  
 #### Quels moyens de communications avez vous mis en place (email, tracking github, slack...) ?
