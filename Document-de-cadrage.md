@@ -90,6 +90,6 @@ Carte choroplèthe des émissions de CO2 dues aux importations et exportations (
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-2.png)
 Voir la section "Esquisses Finales".  
 
-#### Esquisse QUIZZ :+1: 
+#### Esquisse QUIZZ : 
   
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/EsquisseQuizz.png)
