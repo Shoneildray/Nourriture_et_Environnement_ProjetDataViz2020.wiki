@@ -88,4 +88,6 @@ Carte choroplèthe des émissions de CO2 dues aux importations et exportations (
 Évolution de la quantité de terre cultivées et du rendement des terres cultivées, mis en relation avec l'évolution de la quantité de pesticides utilisés dans le monde. A voir pour les unités utilisées.
   
 ![](https://github.com/Shoneildray/DataViz/blob/main/Images%20wiki/visu3-2.png)
-Voir la section "Esquisses Finales".
+Voir la section "Esquisses Finales".  
+
+#### Esquisse QUIZZ :+1: 
