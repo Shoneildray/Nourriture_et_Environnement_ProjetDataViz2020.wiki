@@ -36,9 +36,9 @@ De plus, nous aimerions inclure ces visualisations à un quiz interactif de faç
 - **Couverture géographique** : Mondiale - par pays et région du monde
 - **Durée** : Statistiques depuis 1961 - années disponibles : 2014, 2015, 2016, 2017
 - **Disponible à** : En ligne sur [FAOSTAT](http://www.fao.org/faostat/fr/#data/FBS)  
-
-[Encore en recherche]  
-[...]  
+    
+De façon générale, nous utiliserons le site de l'Organisation des Nations Unies pour l'Alimentation et l'Agriculture (ONUAA) - plus connue sous le nom FAO (Food and Agriculture Organization of the United Nations), équivalent anglais du sigle. Pour plus de détails, voir la section "Données" de la page Wiki.
+ 
 
 Pour plus d'informations, voir la section "Données".
 
