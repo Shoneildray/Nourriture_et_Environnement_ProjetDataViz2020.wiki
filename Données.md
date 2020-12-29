@@ -1,10 +1,10 @@
 **Liste des sources de données utilisées**
 
-- Food Loss and Waste Database : [FOA](http://www.fao.org/platform-food-loss-waste/flw-data/en/)
-- New Food Balances (pop ref : 2019) (consommation kg/personne/an par produit par pays - 2014 à 2017) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBS)
-- Food Balances (old methodology and population) (pop ref 2015) (consommation kg/personne/an par produit par pays - 1961 à 2013) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBSH)
-- Emissions Intensities (CO2eq/kg/an par produit par pays - 1961 à 2017): [FOASTAT](http://www.fao.org/faostat/en/#data/EI)  
+- **Food Loss and Waste Database** : [FOA](http://www.fao.org/platform-food-loss-waste/flw-data/en/)
+- **New Food Balances - Food Supply Quantity** (pop ref : 2019) (consommation kg/personne/an par produit par pays - 2014 à 2017) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBS)
+- **Food Balances** (old methodology and population) (pop ref 2015) (consommation kg/personne/an par produit par pays - 1961 à 2013) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBSH)
+- **Emissions Intensities** (CO2eq/kg/an par produit par pays - 1961 à 2017): [FOASTAT](http://www.fao.org/faostat/en/#data/EI)  
   **Attention !** : Les émissions de gaz à effet de serre utilisées dans le calcul de l'indicateur sont limitées aux émissions générées dans le cadre de la production agricole et de l'élevage. Les éventuelles émissions issues des processus de production et de consommation en amont et en aval, ainsi que celles liées à la commercialisation des produits, sont exclues. Il s'agit d'une simplification par rapport aux méthodes d'estimation plus complexes, généralement basées sur des analyses de cycle de vie des produits, auxquelles les données de l'indicateur FAOSTAT ne doivent donc pas être comparées.
-- Rendement (Production / Superficie cultivée en hg/ha/an par produit par pays - 1961 à 2019) : [FOASTAT](http://www.fao.org/faostat/fr/#data/QC)
-- Indicateur de Pesticides (kg/ha par pays - 1990 à 2018) : [FOASTAT](http://www.fao.org/faostat/fr/#data/EP)     
+- **Rendement** (Production / Superficie cultivée en hg/ha/an par produit par pays - 1961 à 2019) : [FOASTAT](http://www.fao.org/faostat/fr/#data/QC)
+- **Indicateur de Pesticides** (kg/ha par pays - 1990 à 2018) : [FOASTAT](http://www.fao.org/faostat/fr/#data/EP)     
   **Attention !** : Aucune distinction faite par produit. "Pesticides (total)" comprend les catégories de pesticides suivantes : Fongicides et bactéricides, herbicides, insecticides, régulateurs de croissance des plantes, fongicides pour le traitement des semences, insecticides pour le traitement des semences, huiles minérales, rodenticides, désinfectants, et autres pesticides non spécifiés ailleurs.
