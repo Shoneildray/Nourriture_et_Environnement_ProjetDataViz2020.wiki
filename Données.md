@@ -1,6 +1,6 @@
 ## Liste des sources de données utilisées   
 ### Viualisation n°1   
-- **New Food Balances - Food Supply Quantity** (pop ref : 2019) (consommation kg/personne/an par produit par pays - 2014 à 2017) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBS) : c'est la quantité des produits alimentaires, en kg, qu'un pays met à disposition pour la consommation, cette donnée inclut aussi les déchets alimentaires.
+- **New Food Balances - Food Supply Quantity** (pop ref : 2019) (consommation kg/personne/an par produit par pays - 2014 à 2017) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBS) : c'est la quantité des produits alimentaires, en kg, qu'un pays met à disposition pour la consommation, cette donnée inclut aussi les déchets alimentaires.  
 Un bilan alimentaire fournit une image complète de l'offre alimentaire d'un pays pour une certaine période. Un bilan alimentaire montre pour chaque aliment (pour chaque produit primaire ) la quantité potentiellement disponible pour l'alimentation humaine. Pour un pays donné, la somme de la quantité totale des aliments produite et de la quantité importée, une fois ajustée des variations des stocks qui se sont produites au cours de la période de référence, donne l'approvisionnement disponible pendant cette période.
 
 
