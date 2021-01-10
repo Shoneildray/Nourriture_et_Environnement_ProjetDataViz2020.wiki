@@ -1,6 +1,6 @@
 ## Liste des sources de données utilisées   
 ### Viualisation n°1   
-- **New Food Balances - Food Supply Quantity** (pop ref : 2019) (consommation kg/personne/an par produit par pays - 2014 à 2017) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBS)
+- **New Food Balances - Food Supply Quantity** (pop ref : 2019) (consommation kg/personne/an par produit par pays - 2014 à 2017) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBS) la quantité des produits alimentaires, en kg, qu'un pays met à disposition pour la consommation, cette donnée inclut aussi les déchets alimentaires.
 - **Food Balances - Food Supply Quantity** (old methodology and population) (pop ref 2015) (consommation kg/personne/an par produit par pays - 1961 à 2013) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBSH)
 - **Emissions Intensities** (CO2eq/kg/an par produit par pays - 1961 à 2017): [FOASTAT](http://www.fao.org/faostat/en/#data/EI)  
   *Remarque* : Les émissions de gaz à effet de serre utilisées dans le calcul de l'indicateur sont limitées aux émissions générées dans le cadre de la production agricole et de l'élevage. Les éventuelles émissions issues des processus de production et de consommation en amont et en aval, ainsi que celles liées à la commercialisation des produits, sont exclues. Il s'agit d'une simplification par rapport aux méthodes d'estimation plus complexes, généralement basées sur des analyses de cycle de vie des produits, auxquelles les données de l'indicateur FAOSTAT ne doivent donc pas être comparées.  
