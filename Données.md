@@ -1,12 +1,11 @@
 ## Liste des sources de données utilisées   
 ### Viualisation n°1   
 - **New Food Balances - Food Supply Quantity** (pop ref : 2019) (consommation kg/personne/an par produit par pays - 2014 à 2017) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBS) : c'est la quantité des produits alimentaires, en kg, qu'un pays met à disposition pour la consommation, cette donnée inclut aussi les déchets alimentaires.  
-Un bilan alimentaire fournit une image complète de l'offre alimentaire d'un pays pour une certaine période. Un bilan alimentaire montre pour chaque aliment (pour chaque produit primaire ) la quantité potentiellement disponible pour l'alimentation humaine. Pour un pays donné, la somme de la quantité totale des aliments produite et de la quantité importée, une fois ajustée des variations des stocks qui se sont produites au cours de la période de référence, donne l'approvisionnement disponible pendant cette période.
-
-
+Un bilan alimentaire fournit une image complète de l'offre alimentaire d'un pays pour une certaine période. Un bilan alimentaire montre pour chaque aliment (pour chaque produit primaire ) la quantité potentiellement disponible pour l'alimentation humaine. Pour un pays donné, la somme de la quantité totale des aliments produite et de la quantité importée, une fois ajustée des variations des stocks qui se sont produites au cours de la période de référence, donne l'approvisionnement disponible pendant cette période.  
 - **Food Balances - Food Supply Quantity** (old methodology and population) (pop ref 2015) (consommation kg/personne/an par produit par pays - 1961 à 2013) : [FOASTAT](http://www.fao.org/faostat/en/#data/FBSH)
 - **Emissions Intensities** (CO2eq/kg de produit/an par pays - 1961 à 2017): [FOASTAT](http://www.fao.org/faostat/en/#data/EI)  : comprendre des données analytiques sur l’intensité d’émissions de gaz à effet de serre (GES) par (unité de) produit.     
   *Remarque* : Les émissions de gaz à effet de serre utilisées dans le calcul de l'indicateur sont limitées aux émissions générées dans le cadre de la production agricole et de l'élevage. Les éventuelles émissions issues des processus de production et de consommation en amont et en aval, ainsi que celles liées à la commercialisation des produits, sont exclues. Il s'agit d'une simplification par rapport aux méthodes d'estimation plus complexes, généralement basées sur des analyses de cycle de vie des produits, auxquelles les données de l'indicateur FAOSTAT ne doivent donc pas être comparées.  
+- **Indicateurs de développement - PNUD** :[populationdata](https://www.populationdata.net/palmares/idh/) 
 ### Visualisation n°2  
 - **Food Loss and Waste Database** : [FOA](http://www.fao.org/platform-food-loss-waste/flw-data/en/)  
 ### Visualisation n°3 - Version 2  
