@@ -1,1 +1,5 @@
-##### Ci-dessous, les esquisses des visualisations qui seront incluses dans notre quizz interactif.
+##### Ci-dessous, les esquisses des visualisations qui seront incluses dans notre quizz interactif.  
+
+- **Calcul et Traitement des Données :**  
+Cette visualisation porte sur 125 pays du monde et vise à déterminer la quantité des émissions de gaz à effet de serre pour chaque pays, en fonction de son régime alimentaire. Cette quantité est calculée à partir des disponibilités alimentaires par habitant(en kilogrammes par personne et par an) et, l’intensités des d’émissions de gaz à effet de serre par (unité de) produit (en kg de CO2 équivalent par kg de produit). Les données sont réparties entre produits alimentaires d'origine animale(porc, volaille, bœuf, agneau et chèvre, poisson, œufs et lait) non animale (blé et produits à base de blé, riz, Tomates, Pommes) qui couvre la consommation dans chaque pays.  
+La quantité *Kg Co2eq/personne/an* est calculé en multipliant les disponibilités alimentaires par habitant (kg/personne/an) et la médiane de l'intensité des émissions dans le monde pour un produit données.
