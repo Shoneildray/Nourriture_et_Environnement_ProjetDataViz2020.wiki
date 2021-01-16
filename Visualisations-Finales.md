@@ -1,6 +1,6 @@
 ##### Ci-dessous, des informations sur les visualisations incluses dans notre quizz interactif.  
 
 ### Viualisation n°1   
-- **Calcul et Traitement des Données :**  
+**Calcul et Traitement des Données :**  
 Cette visualisation porte sur 125 pays du monde et vise à représenter la quantité des émissions de gaz à effet de serre de chaque pays en fonction de l'aliment considéré. Cette quantité est calculée à partir de la disponibilité alimentaire du produit (en kilogrammes par personne et par an) et de l’intensité des d’émissions de gaz à effet de serre par kg produit de l'aliment (en kg de CO2 équivalent par kg de produit). Les données sont réparties entre aliments d'origine animale (porc, volaille, bœuf, agneau et chèvre, poisson, œufs et lait) et aliments d'origine non animale (blé et produits à base de blé, riz, Tomates, Pommes). Choix d'aliments variés ...
 La quantité *Kg Co2eq/personne/an* est calculée en multipliant les disponibilités alimentaires par habitant (kg/personne/an) et la médiane de l'intensité des émissions dans le monde pour un produit donné. En effet, pas de distinction faite sur provenance ...
