@@ -61,9 +61,9 @@ Cet ouvrage porte un regard objectif et multidisciplinaire sur la question de l'
 Mise en place de points hebdomadaires.
 #### Quels rôles avez vous identifiés au sein du groupe (design, développement D3, pré-traitement des données, suivi, etc.) ? 
 - **Amal El-Haddad**, **Bastien Nollet**  & **Elena Berhocoïrigoin** : Conception du Github-wiki, Peer-review, conception des visualisations   
-- **Amal El-Haddad** : Réalisation de la visualisation n°1 (design, développement D3, pré-traitement des données, etc.), design du quizz
-- **Bastien Nollet** : Réalisation de la visualisation n°3 (design, développement D3, pré-traitement des données, etc.), création du quizz
-- **Elena Berhocoïrigoin** : Réalisation de la visualisation n°2 (design, développement D3, pré-traitement des données, etc.), scénario du quizz, chef de projet : rédaction github-Wiki, suivi des échéances, organisation des points
+- **Amal El-Haddad** : Réalisation de la visualisation n°1 (design, développement D3, pré-traitement des données, etc.), création et design du quizz
+- **Bastien Nollet** : Réalisation de la visualisation n°3 (design, développement D3, pré-traitement des données, etc.), création du quizz, finalisations design
+- **Elena Berhocoïrigoin** : Réalisation de la visualisation n°2 (design, développement D3, pré-traitement des données, etc.), scénario du quizz, finalisations design, chef de projet : rédaction github-Wiki, suivi des échéances, organisation des points
 
 # Scan des esquisses
 #### Visualisation 1 - version 1 :
